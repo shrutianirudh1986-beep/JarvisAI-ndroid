@@ -13,7 +13,7 @@ jobs:
           java-version: "21"
       - name: Install the Android platform
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.1" "build-tools;36.0.0"
-      - name: run: chmod +x ./gradlew Test and build
+      - name:run: chmod +x ./gradlew Test and build
         run: ./gradlew :core:domain:test :app:assembleDebug :app:assemblePreview --stacktrace
       - uses: actions/upload-artifact@v7
         with:
